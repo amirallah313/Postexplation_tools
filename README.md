@@ -46,8 +46,8 @@ It's written in pure **Bash**, requires no external dependencies, and runs clean
 
 ```bash
 # Clone the repository
-git clone https://github.com/amirallah/Postexplation_tools.git
-cd YOUR_REPO
+git clone https://github.com/amirallah313/Postexplation_tools.git
+cd NAME_REPO
 
 # Make it executable
 chmod +x script.sh
